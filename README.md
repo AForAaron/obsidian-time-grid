@@ -49,8 +49,6 @@ TASK_INTEGRATION_SPEC.md   任务集成规格
 
 插件只读写你 vault 内的 Markdown 文件，不联网、不上传。所有删除操作都有二次确认；危险的批量写入会被拒绝而非静默执行。
 
-<!-- readme-skeleton: 顶部为统一骨架，其下为原文，未删减 -->
-
 ---
 
 
